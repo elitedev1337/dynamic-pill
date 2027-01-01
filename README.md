@@ -1,1 +1,1 @@
-# dynamic-island-aosp
+# dynamic-pil
